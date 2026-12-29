@@ -13,7 +13,7 @@ require (
 	github.com/alicebob/miniredis/v2 v2.41.0
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/fxamacker/cbor/v2 v2.10.0
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/go-ldap/ldap/v3 v3.4.15
 	github.com/go-webauthn/webauthn v0.18.2
 	github.com/golang-jwt/jwt/v5 v5.4.0
